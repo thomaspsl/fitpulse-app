@@ -73,6 +73,6 @@
 
 <div align='center'>  
   
-  Instagram [@thomaspssl](https://www.instagram.com/thomaspssl) • GitHub [@thomaspsl](https://github.com/thomaspsl) • Twitter [@thomaspssl](https://twitter.com/thomaspssl)
+  Discord [@thomaspsl](https://discord.com/users/264746272353681408) • GitHub [@thomaspsl](https://github.com/thomaspsl)
   
 </div>
